@@ -1,5 +1,7 @@
 # Welcome! 👋
 
+[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
+
 I'm Alex, a Data Analyst passionate about advancing toward Data Science. My mission is to leverage data visualization, predictive analytics, and automation to deliver value and innovation. My interest is in building data-driven solutions that help teams make better decisions and drive impact.
 
 - 🔭 I’m always exploring new technologies in Data Science and Analytics.
